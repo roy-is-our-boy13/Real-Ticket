@@ -1,6 +1,12 @@
 import { useRef, useState } from 'react'
 
-const books = ['Book title']
+const books = [
+  'The Bible',
+  'The Apocrypha',
+  'The Talmud',
+  'The Ninety-Five Theses',
+  'Institutes of the Christian Religion',
+]
 
 function Books() {
   const [selectedBook, setSelectedBook] = useState(null)
