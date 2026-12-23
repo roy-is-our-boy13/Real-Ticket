@@ -63,6 +63,18 @@
   scroll-margin-top: 24px;
 }
 
+.home-image-link {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.home-post-image {
+  display: block;
+  width: min(600px, 100%);
+  height: auto;
+  border-radius: 8px;
+}
+
 .menu-tab:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Bio from './components/Bio'
 import Books from './components/Books'
 import Movies from './components/Movies'
+import crossPostImage from './assets/cross-post.jpg'
 import './App.css'
 
 function App() {
@@ -57,6 +58,22 @@ function App() {
           </nav>
         )}
       </div>
+      {!activePage && (
+        <main className="page-content">
+          <a
+            className="home-image-link"
+            href="https://www.facebook.com/groups/2419255661497957/posts/5926253877464767/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              className="home-post-image"
+              src={crossPostImage}
+              alt="21 reasons why you must cherish and identify with the Cross"
+            />
+          </a>
+        </main>
+      )}
       {activePage && (
         <main className="page-content">
           {activePage === 'bio' && <Bio />}
