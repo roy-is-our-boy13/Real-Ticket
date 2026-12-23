@@ -3,31 +3,31 @@ import { useRef, useState } from 'react'
 const books = [
   {
     title: 'The Bible',
-    image: 'https://chatgpt.com/s/i_6b2c1b5fc9e08191924e96968fd6308d',
+    image: 'https://um-insight.net/downloads/313/download/Holy-Bible.jpg?cb=d7c66cda21ffa0b59262145100eec59f&w=1050',
     description:
       "The Bible is the sacred collection of writings central to Christianity. It consists of the Old Testament and New Testament. The Old Testament contains accounts of creation, God's covenant with Israel, Jewish history, wisdom, and prophecy. The New Testament focuses on the life and teachings of Jesus Christ, His death and resurrection, the early Church, and Christian teachings. Christians regard the Bible as inspired by God and foundational to their faith.",
   },
   {
     title: 'The Apocrypha',
-    image: 'https://chatgpt.com/s/i_6b2c1b684b1881919f1891d7a2cb5561',
+    image: 'https://m.media-amazon.com/images/I/81QbhTuFrXL._AC_UF1000,1000_QL80_.jpg',
     description:
       'The Apocrypha refers to a collection of ancient Jewish religious writings, many composed during the centuries before Jesus. These books include Tobit, Judith, Wisdom of Solomon, Sirach, Baruch, and 1 and 2 Maccabees. They contain teachings about wisdom, faith, history, prayer, and remaining faithful to God. These writings are included in Catholic and Eastern Orthodox biblical traditions, although their exact contents and classification vary. Most Protestant traditions place them outside the Old Testament canon.',
   },
   {
     title: 'The Talmud',
-    image: 'https://chatgpt.com/s/i_6b2c1b6f4510819196e645ff4b9a1c4a',
+    image: 'https://images.booksense.com/images/447/323/9781396323447.jpg',
     description:
       'The Talmud is one of the most important collections of Jewish rabbinic teachings and discussions. It consists primarily of the Mishnah, which records Jewish oral law, and the Gemara, which contains rabbinic analysis and commentary on the Mishnah. There are two major versions: the Jerusalem Talmud and the Babylonian Talmud. It explores Jewish law, ethics, traditions, biblical interpretation, prayer, and everyday religious life. It remains foundational to Rabbinic Judaism.',
   },
   {
     title: 'The Ninety-Five Theses',
-    image: 'https://chatgpt.com/s/i_6b2c1b74660c81919e498c5e41a69e5f',
+    image: 'https://ms.fortresspress.com/images/productsh/0800612655h.jpg',
     description:
       "Written by Martin Luther in 1517, the Ninety-Five Theses were a series of theological arguments criticizing the abuse of indulgences within the Catholic Church. Luther questioned the idea that financial contributions could reduce spiritual penalties and emphasized repentance and God's grace. Traditionally associated with the beginning of the Protestant Reformation, this document helped spark major religious debates that transformed Western Christianity.",
   },
   {
     title: 'Institutes of the Christian Religion',
-    image: 'https://chatgpt.com/s/i_6b2c1b7c0d188191be70fc5999d0642a',
+    image: 'https://www.wtsbooks.com/cdn/shop/products/9780802881663_grande.jpg?v=1569286787',
     description:
       'Written by John Calvin and first published in 1536, this influential theological work systematically explains Protestant Christian beliefs. It discusses the knowledge of God, Scripture, creation, sin, salvation, Jesus Christ, the Holy Spirit, prayer, and the Church. Calvin emphasizes God\'s sovereignty, divine grace, faith, and predestination. The book became one of the most influential works in the development of Reformed and Presbyterian theology.',
   },
