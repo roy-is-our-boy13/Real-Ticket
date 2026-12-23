@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 
+/** Bio component */
 const people = [
   {
     name: 'Jesus of Nazareth',
