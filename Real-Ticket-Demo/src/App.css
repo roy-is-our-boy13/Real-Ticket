@@ -152,6 +152,20 @@
   text-align: center;
 }
 
+.detail-person-image {
+  width: 100%;
+  min-height: 180px;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.detail-text-placeholder ul {
+  margin: 0;
+  padding-left: 18px;
+  text-align: left;
+}
+
 @media (max-width: 520px) {
   .detail-template {
     grid-template-columns: 1fr;
