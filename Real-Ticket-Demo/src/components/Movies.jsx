@@ -17,7 +17,7 @@ const movies = [
   },
   {
     title: 'Ben-Hur',
-    image: 'https://www.imdb.com/title/tt0052618/',
+    image: 'https://i.ebayimg.com/images/g/io0AAOSwU-pXt8vO/s-l400.jpg',
     description:
       'Directed by William Wyler and starring Charlton Heston, Ben-Hur is a historical epic set during the time of Jesus Christ. It follows Judah Ben-Hur, a Jewish prince who is betrayed by his childhood friend and sentenced to slavery. His journey becomes one of revenge, suffering, forgiveness, and redemption. Although Jesus is not the central character, His presence and teachings profoundly influence the story. The film explores the power of forgiveness and the transformation of the human heart.',
   },
