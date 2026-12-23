@@ -7,7 +7,7 @@ const people = [
   'John Calvin',
   'John Wesley',
 ]
-
+/** Testing the Bio component */
 function Bio() {
   const [selectedPerson, setSelectedPerson] = useState(null)
   const dialogRef = useRef(null)
